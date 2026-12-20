@@ -151,4 +151,4 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Apex Legends · Updated 2026-12-19 · Shared under the MIT License*
+*Apex Legends · Updated 2026-12-20 · Shared under the MIT License*
